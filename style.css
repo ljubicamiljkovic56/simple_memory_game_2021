@@ -3,4 +3,11 @@
     flex-wrap: wrap;
     height: 300px;
     width: 400px;
+    margin: 0 auto;
+}
+
+.game-title, .score-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
